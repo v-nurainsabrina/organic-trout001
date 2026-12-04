@@ -23,3 +23,5 @@ python manage.py collectstatic
 ```python
 python manage.py runserver
 ```
+
+push to new repo
